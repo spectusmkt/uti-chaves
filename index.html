@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaveiro em Cascavel 24 Horas | UTI das Chaves – Ligue (45) 98401-3757</title>
+<link rel="preload" as="image" href="img/hero-fachada-1100.webp" imagesrcset="img/hero-fachada-640.webp 640w, img/hero-fachada-1100.webp 1100w" imagesizes="(max-width:880px) 100vw, 520px" fetchpriority="high">
 <meta name="claude:search" content="Website for a locksmith business with a dark navy hero, gold accents and call and WhatsApp buttons. Home and service pages list problems with solutions, how the work is done, steps, reviews and an FAQ accordion. Similar to a local emergency locksmith site.">
 <meta name="description" content="Chaveiro em Cascavel 24 horas, há mais de 31 anos. Abertura de carro e porta sem danos, chave canivete, chave codificada e fechaduras. Atendimento no local: (45) 98401-3757.">
 <link rel="canonical" href="https://utidaschaves.com.br/">
@@ -145,14 +146,31 @@ section{padding:72px 0}
 .trust div{display:flex;align-items:center;gap:8px}
 .trust strong{color:#fff;font-size:1.05rem}
 .stars{color:var(--gold);letter-spacing:2px}
-.hero-card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px}
-.hero-card h2{font-size:1.15rem;margin-bottom:14px;letter-spacing:-.01em}
-.quick{display:grid;gap:10px}
-.quick a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);text-decoration:none;font-weight:600;font-size:.95rem;transition:background .15s}
-.quick a:hover{background:rgba(245,179,32,.16)}
-.quick span.ic{width:38px;height:38px;border-radius:10px;background:var(--gold);color:var(--navy-3);display:grid;place-items:center;flex:none}
-.quick span.ic svg{width:20px;height:20px}
-.quick small{display:block;font-weight:400;color:#b5bfdc;font-size:.8rem}
+.hero-photo{position:relative;margin:0}
+.hero-photo:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:2px solid rgba(245,179,32,.55);border-radius:28px;z-index:0}
+.hero-photo .ph{position:relative;z-index:1;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);aspect-ratio:1100/714;background:var(--navy-2)}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-photo .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,66,.55),transparent 14%,transparent 86%,rgba(14,26,66,.55)),linear-gradient(transparent 62%,rgba(10,18,48,.55))}
+.hero-photo .tag{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;background:#fff;color:var(--navy-3);border-radius:14px;padding:10px 14px;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);font-size:.82rem;line-height:1.25}
+.hero-photo .tag,.hero-photo .tag strong{text-transform:none;letter-spacing:0}
+.hero-photo .tag strong{display:block;font-size:.92rem}
+.hero-photo .tag .ic{width:34px;height:34px;border-radius:10px;background:var(--gold);display:grid;place-items:center;flex:none}
+.hero-photo .tag .ic svg{width:18px;height:18px}
+.hero-photo .t1{left:-18px;bottom:-18px}
+.hero-photo .t2{right:16px;top:16px;background:rgba(10,18,48,.82);color:#fff;backdrop-filter:blur(6px);padding:7px 12px;border-radius:999px;font-weight:600}
+.hero-photo .t2 i{width:8px;height:8px;border-radius:50%;background:#2fd36b;animation:blink 1.4s infinite}
+@media(max-width:880px){.hero-photo{margin:18px 6px 0}.hero-photo .t1{left:10px;bottom:-16px}}
+
+/* faixa de emergência */
+.emg{background:var(--gold);padding:14px 0}
+.emg .wrap{display:flex;align-items:center;gap:16px}
+.emg h2{font-size:1rem;color:var(--navy-3);white-space:nowrap;margin:0}
+.emg .quick{display:flex;gap:8px;flex:1}
+.emg .quick a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:7px;padding:9px 12px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:.86rem;white-space:nowrap;transition:background .15s,transform .15s}
+.emg .quick a:hover{background:var(--navy-3);transform:translateY(-1px)}
+.emg .quick svg{width:17px;height:17px;color:var(--gold);flex:none}
+@media(max-width:1100px){.emg .wrap{flex-direction:column;align-items:stretch;gap:10px}.emg h2{text-align:center}}
+@media(max-width:620px){.emg .quick{display:grid;grid-template-columns:1fr 1fr}.emg .quick a{white-space:normal;line-height:1.2;border-radius:14px;padding:10px;font-size:.84rem;justify-content:flex-start;text-align:left}}
 @media(max-width:880px){.hero .wrap{grid-template-columns:1fr}.hero{padding:44px 0 64px}}
 
 /* problems */
@@ -321,15 +339,23 @@ footer ul{list-style:none;display:grid;gap:6px}
         <div><strong>24h</strong> de dia e de noite</div>
       </div>
     </div>
-    <div class="hero-card">
-      <h2>Qual é a sua emergência?</h2>
-      <div class="quick">
-        <a href="abrir-carro-trancado-cascavel/index.html"><span class="ic"><svg><use href="#i-car"/></svg></span><span>Chave trancada no carro<small>Abertura de carro sem danos</small></span></a>
-        <a href="abertura-de-portas-cascavel/index.html"><span class="ic"><svg><use href="#i-door"/></svg></span><span>Fiquei para fora de casa<small>Abertura de portas</small></span></a>
-        <a href="chave-canivete-cascavel/index.html"><span class="ic"><svg><use href="#i-wrench"/></svg></span><span>Chave canivete quebrada<small>Troca de capa e conserto</small></span></a>
-        <a href="chave-codificada-cascavel/index.html"><span class="ic"><svg><use href="#i-chip"/></svg></span><span>Perdi a chave do carro<small>Chave codificada nova</small></span></a>
-      </div>
-    </div>
+    <figure class="hero-photo">
+      <div class="ph"><img src="img/hero-fachada-1100.webp" srcset="img/hero-fachada-640.webp 640w, img/hero-fachada-1100.webp 1100w" sizes="(max-width:880px) 100vw, 520px" width="1100" height="714" fetchpriority="high" decoding="async" alt="Loja da UTI das Chaves, chaveiro na Rua Europa, Periolo, em Cascavel"></div>
+      <span class="tag t2"><i></i>Atendimento 24h</span>
+      <figcaption class="tag t1"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><strong>Loja física em Cascavel</strong>Rua Europa – Periolo</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="emg" aria-label="Escolha sua emergência">
+  <div class="wrap">
+    <h2>Qual é a sua emergência?</h2>
+    <nav class="quick">
+      <a href="abrir-carro-trancado-cascavel/index.html"><svg><use href="#i-car"/></svg>Chave trancada no carro</a>
+      <a href="abertura-de-portas-cascavel/index.html"><svg><use href="#i-door"/></svg>Fiquei para fora de casa</a>
+      <a href="chave-canivete-cascavel/index.html"><svg><use href="#i-wrench"/></svg>Chave canivete quebrada</a>
+      <a href="chave-codificada-cascavel/index.html"><svg><use href="#i-chip"/></svg>Perdi a chave do carro</a>
+    </nav>
   </div>
 </section>
 
